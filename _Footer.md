@@ -1,4 +1,4 @@
-**Git procedure**
+# Git procedure
 
 All work should be done on a branch called "<Topic>/#<Issue number>"
 
