@@ -1,9 +1,9 @@
 # Welcome to the game1 wiki!
 Let's do this!
 
-# Phaser
-Useful cheatsheet for Phaser:
-https://gist.github.com/woubuc/6ef002051aeef453a95b
+# Technology
+* Useful cheatsheet for Phaser: https://gist.github.com/woubuc/6ef002051aeef453a95b
+* Hello world with node.js and express.js: http://expressjs.com/en/starter/hello-world.html
 
 # Git procedure
 * All work should be done on a branch called "\<Topic\>/#\<Issue Number\>"
