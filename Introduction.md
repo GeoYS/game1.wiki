@@ -6,6 +6,7 @@ Let's do this!
 * Hello world with node.js and express.js: http://expressjs.com/en/starter/hello-world.html
 
 # Git procedure
-* All work should be done on a branch called "\<Topic\>/#\<Issue Number\>"
+Replace what is in the angle brackets:
+* All work should be done on a branch called "[\<Topic\>]/#\<Issue Number\>"
 * All commit messages should be prefixed with "Issue #\<Issue number\>"
 
