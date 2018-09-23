@@ -5,5 +5,7 @@ Let's do this!
 Useful cheatsheet for Phaser:
 https://gist.github.com/woubuc/6ef002051aeef453a95b
 
-
+# Git procedure
+All work should be done on a branch called "/#"
+All commit messages should be prefixed with "Issue #<Issue number"
 
