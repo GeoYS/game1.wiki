@@ -5,6 +5,7 @@
 
 # Client
 Code is split into states. 
+The states transition as as follows: init -> load-assets -> login -> lobby -> pregame -> ingame
 
 # Server
 Client interface defined in server.js. Interface calls route the client requests to the manager objects (i.e. GameManager, LobbyManager, UserManager). These in turn digest the request and return relevant information to the client.
